@@ -1,11 +1,8 @@
-import { StyleSheet, Text, View } from "react-native";
+import Incomming_request from "@/components/custom/Incomming_request";
+import { StyleSheet } from "react-native";
 
 export default function DevicesScreen() {
-  return (
-    <View style={styles.container}>
-      <Text style={styles.text}>Devices</Text>
-    </View>
-  );
+  return <Incomming_request />;
 }
 
 const styles = StyleSheet.create({

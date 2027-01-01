@@ -14,3 +14,204 @@
     sans-serif;
   --font-serif: Georgia, "Times New Roman", serif;
 }
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =========================================
+   ALL SHARE – DESIGN SYSTEM
+========================================= */
+
+@layer base {
+  :root {
+    /* Background colors */
+    --as-background: #0f172b;
+    --as-background-secondary: #151d35;
+    --as-card: #1b2540;
+    --as-card-hover: #24304d;
+
+    /* Brand colors */
+    --as-primary: #8b5cf6;
+    --as-primary-dark: #6c4dff;
+    --as-primary-light: #a78bfa;
+    --as-cyan: #22d3ee;
+
+    /* Text colors */
+    --as-text: #f8fafc;
+    --as-text-secondary: #94a3b8;
+    --as-text-muted: #64748b;
+
+    /* Status colors */
+    --as-success: #34d399;
+    --as-warning: #fbbf24;
+    --as-error: #f87171;
+
+    /* Border colors */
+    --as-border: #293550;
+    --as-border-light: #3b4968;
+  }
+}
+
+/* =========================================
+   BACKGROUND UTILITIES
+========================================= */
+
+@layer utilities {
+  .bg-app {
+    background-color: #0f172b;
+  }
+
+  .bg-secondary {
+    background-color: #151d35;
+  }
+
+  .bg-card {
+    background-color: #1b2540;
+  }
+
+  .bg-card-hover {
+    background-color: #24304d;
+  }
+
+  .bg-primary {
+    background-color: #8b5cf6;
+  }
+
+  .bg-primary-dark {
+    background-color: #6c4dff;
+  }
+
+  .bg-primary-light {
+    background-color: #a78bfa;
+  }
+
+  .bg-cyan {
+    background-color: #22d3ee;
+  }
+
+  .bg-success {
+    background-color: #34d399;
+  }
+
+  .bg-warning {
+    background-color: #fbbf24;
+  }
+
+  .bg-error {
+    background-color: #f87171;
+  }
+
+  /* =========================================
+     TEXT UTILITIES
+  ========================================= */
+
+  .text-main {
+    color: #f8fafc;
+  }
+
+  .text-secondary {
+    color: #94a3b8;
+  }
+
+  .text-muted {
+    color: #64748b;
+  }
+
+  .text-primary {
+    color: #8b5cf6;
+  }
+
+  .text-primary-light {
+    color: #a78bfa;
+  }
+
+  .text-cyan {
+    color: #22d3ee;
+  }
+
+  .text-success {
+    color: #34d399;
+  }
+
+  .text-warning {
+    color: #fbbf24;
+  }
+
+  .text-error {
+    color: #f87171;
+  }
+
+  /* =========================================
+     BORDER UTILITIES
+  ========================================= */
+
+  .border-default {
+    border-width: 1px;
+    border-color: #293550;
+  }
+
+  .border-light {
+    border-width: 1px;
+    border-color: #3b4968;
+  }
+
+  .border-primary {
+    border-width: 1px;
+    border-color: #8b5cf6;
+  }
+
+  .border-cyan {
+    border-width: 1px;
+    border-color: #22d3ee;
+  }
+
+  /* =========================================
+     GLASS EFFECT UTILITIES
+  ========================================= */
+
+  .glass-card {
+    background-color: rgba(27, 37, 64, 0.75);
+    border-width: 1px;
+    border-color: rgba(167, 139, 250, 0.15);
+    border-radius: 16px;
+  }
+
+  .glass-panel {
+    background-color: rgba(21, 29, 53, 0.8);
+    border-width: 1px;
+    border-color: rgba(148, 163, 184, 0.12);
+    border-radius: 20px;
+  }
+
+  /* =========================================
+     COMPONENT UTILITIES
+  ========================================= */
+
+  .as-button {
+    background-color: #8b5cf6;
+    border-radius: 12px;
+    padding: 12px 20px;
+  }
+
+  .as-button-secondary {
+    background-color: #1b2540;
+    border-width: 1px;
+    border-color: #3b4968;
+    border-radius: 12px;
+    padding: 12px 20px;
+  }
+
+  .as-input {
+    background-color: #151d35;
+    border-width: 1px;
+    border-color: #293550;
+    border-radius: 12px;
+    padding: 12px 16px;
+  }
+
+  .as-divider {
+    height: 1px;
+    background-color: #293550;
+  }
+}

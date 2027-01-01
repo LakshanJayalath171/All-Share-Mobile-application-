@@ -166,6 +166,11 @@
     border-color: #22d3ee;
   }
 
+  .border-error {
+    border-width: 1px;
+    border-color: #f87171;
+  }
+
   /* =========================================
      GLASS EFFECT UTILITIES
   ========================================= */

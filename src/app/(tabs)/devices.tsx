@@ -1,5 +1,5 @@
-import Transfer_success from "@/components/custom/Transfer_success";
+import Transfer_faild from "@/components/custom/Transfer_faild";
 
 export default function DevicesScreen() {
-  return <Transfer_success />;
+  return <Transfer_faild />;
 }

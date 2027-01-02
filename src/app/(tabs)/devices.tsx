@@ -1,5 +1,5 @@
-import Transfer_faild from "@/components/custom/Transfer_faild";
+import Radar from "@/components/custom/Radar";
 
 export default function DevicesScreen() {
-  return <Transfer_faild />;
+  return <Radar />;
 }

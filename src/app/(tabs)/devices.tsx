@@ -1,5 +1,5 @@
-import Radar from "@/components/custom/Radar";
+import Transfer_progress from "@/components/custom/Transfer_progress";
 
 export default function DevicesScreen() {
-  return <Radar />;
+  return <Transfer_progress />;
 }
